@@ -1,0 +1,26 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.subject {
+    border: 1px solid black;
+    padding: 15px;
+    width: 30%;
+    cursor: pointer;
+    background-color: #f0f0f0;
+}
+
+.subject:hover {
+    background-color: #ddd;
+}
+
+.result {
+    margin-top: 30px;
+}
